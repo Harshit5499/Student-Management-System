@@ -90,4 +90,17 @@ export const deleteCourse = async (id) => {
   return response.data;
 };
 
+
+// Settings Management APIs
+
+export const getSettings = async () => {
+  const response = await API.get("/settings");
+  return response.data;
+};
+
+export const updateSettings = async (settingsData) => {
+  const response = await API.put("/settings", settingsData);
+  return response.data;
+};
+
 export default API;
