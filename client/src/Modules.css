@@ -1,0 +1,174 @@
+.module-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.module-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.module-heading h1 {
+  font-size: 27px;
+  margin-bottom: 7px;
+}
+
+.module-heading p {
+  color: #777;
+}
+
+.module-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.module-stat {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e9e9ef;
+}
+
+.module-stat span {
+  color: #777;
+  font-size: 14px;
+}
+
+.module-stat h2 {
+  margin-top: 12px;
+  font-size: 27px;
+  color: #24243a;
+}
+
+.module-card {
+  padding: 24px;
+}
+
+.module-card h2 {
+  margin-bottom: 20px;
+  font-size: 19px;
+}
+
+.module-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.module-form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.module-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+}
+
+.module-form input,
+.module-form select,
+.module-toolbar input,
+.module-filters input,
+.module-filters select {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid #dedee7;
+  border-radius: 7px;
+  outline: none;
+  font: inherit;
+  background: white;
+}
+
+.module-form input:focus,
+.module-form select:focus,
+.module-toolbar input:focus {
+  border-color: #6366f1;
+}
+
+.module-full-width {
+  grid-column: 1 / -1;
+}
+
+.module-form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: row !important;
+  gap: 12px;
+}
+
+.module-form-actions button {
+  cursor: pointer;
+}
+
+.module-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.module-toolbar h2 {
+  margin-bottom: 0;
+}
+
+.module-toolbar input {
+  max-width: 320px;
+}
+
+.module-filters {
+  display: flex;
+  gap: 12px;
+}
+
+.module-filters input,
+.module-filters select {
+  width: auto;
+}
+
+@media (max-width: 900px) {
+  .module-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .module-form {
+    grid-template-columns: 1fr;
+  }
+
+  .module-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .module-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .module-toolbar input {
+    max-width: 100%;
+  }
+
+  .module-filters {
+    flex-direction: column;
+  }
+
+  .module-filters input,
+  .module-filters select {
+    width: 100%;
+  }
+
+  .module-card {
+    padding: 16px;
+  }
+
+  .module-heading h1 {
+    font-size: 22px;
+  }
+}
