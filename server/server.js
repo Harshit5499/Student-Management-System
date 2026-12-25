@@ -24,6 +24,8 @@ app.get("/", (req, res) => {
 });
 
 app.use("/api/students", require("./routes/studentRoutes"));
+app.use("/api/attendance", require("./routes/attendanceRoutes"));
+app.use("/api/results", require("./routes/resultRoutes"));
 
 // Server
 const PORT = process.env.PORT || 5000;
