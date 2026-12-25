@@ -1,3 +1,5 @@
+import Attendance from "./Attendance";
+import Results from "./Results";
 
 import { useEffect, useState } from "react";
 import {
@@ -790,8 +792,8 @@ function App() {
             <Routes>
               <Route path="/" element={<Dashboard />} />
               <Route path="/students" element={<Students />} />
-              <Route path="/attendance" element={<Placeholder title="Attendance Management" />} />
-              <Route path="/results" element={<Placeholder title="Results Management" />} />
+              <Route path="/attendance" element={<Attendance />} />
+              <Route path="/results" element={<Results />} />
               <Route path="/courses" element={<Placeholder title="Course Management" />} />
               <Route path="/settings" element={<Placeholder title="Settings" />} />
             </Routes>
