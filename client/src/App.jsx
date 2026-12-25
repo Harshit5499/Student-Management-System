@@ -1,6 +1,7 @@
 import Attendance from "./Attendance";
 import Results from "./Results";
 import Courses from "./Courses";
+import Settings from "./Settings";
 import { useEffect, useState } from "react";
 import {
   BrowserRouter,
@@ -15,14 +16,14 @@ import {
   ClipboardCheck,
   GraduationCap,
   BookOpen,
-  Settings,
   Search,
   Bell,
   Plus,
   ArrowUpRight,
   Menu,
-  X
-} from "lucide-react";
+  X,
+  Settings as SettingsIcon
+} from "lucide-react"; 
 
 import {
   getStudents,
@@ -40,7 +41,7 @@ function Sidebar({ closeSidebar }) {
     { name: "Attendance", path: "/attendance", icon: ClipboardCheck },
     { name: "Results", path: "/results", icon: GraduationCap },
     { name: "Courses", path: "/courses", icon: BookOpen },
-    { name: "Settings", path: "/settings", icon: Settings }
+    { name: "Settings", path: "/settings", icon: SettingsIcon }
   ];
 
   return (
@@ -795,7 +796,7 @@ function App() {
               <Route path="/attendance" element={<Attendance />} />
               <Route path="/results" element={<Results />} />
               <Route path="/courses" element={<Courses />} />
-              <Route path="/settings" element={<Placeholder title="Settings" />} />
+              <Route path="/settings" element={<Settings />} />
             </Routes>
           </div>
         </main>
