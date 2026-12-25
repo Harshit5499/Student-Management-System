@@ -67,4 +67,27 @@ export const deleteResult = async (id) => {
   return response.data;
 };
 
+
+// Course Management APIs
+
+export const getCourses = async () => {
+  const response = await API.get("/courses");
+  return response.data;
+};
+
+export const addCourse = async (courseData) => {
+  const response = await API.post("/courses", courseData);
+  return response.data;
+};
+
+export const updateCourse = async (id, courseData) => {
+  const response = await API.put(`/courses/${id}`, courseData);
+  return response.data;
+};
+
+export const deleteCourse = async (id) => {
+  const response = await API.delete(`/courses/${id}`);
+  return response.data;
+};
+
 export default API;
