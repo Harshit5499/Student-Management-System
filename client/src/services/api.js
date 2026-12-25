@@ -1,10 +1,10 @@
-
 import axios from "axios";
 
 const API = axios.create({
   baseURL: "/api"
 });
 
+// Student APIs
 export const getStudents = async () => {
   const response = await API.get("/students");
   return response.data;
@@ -22,6 +22,48 @@ export const updateStudent = async (id, studentData) => {
 
 export const deleteStudent = async (id) => {
   const response = await API.delete(`/students/${id}`);
+  return response.data;
+};
+
+// Attendance APIs
+export const getAttendance = async (filters = {}) => {
+  const response = await API.get("/attendance", { params: filters });
+  return response.data;
+};
+
+export const addAttendance = async (data) => {
+  const response = await API.post("/attendance", data);
+  return response.data;
+};
+
+export const updateAttendance = async (id, data) => {
+  const response = await API.put(`/attendance/${id}`, data);
+  return response.data;
+};
+
+export const deleteAttendance = async (id) => {
+  const response = await API.delete(`/attendance/${id}`);
+  return response.data;
+};
+
+// Results APIs
+export const getResults = async (filters = {}) => {
+  const response = await API.get("/results", { params: filters });
+  return response.data;
+};
+
+export const addResult = async (data) => {
+  const response = await API.post("/results", data);
+  return response.data;
+};
+
+export const updateResult = async (id, data) => {
+  const response = await API.put(`/results/${id}`, data);
+  return response.data;
+};
+
+export const deleteResult = async (id) => {
+  const response = await API.delete(`/results/${id}`);
   return response.data;
 };
 
